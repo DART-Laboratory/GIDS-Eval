@@ -336,3 +336,7 @@ The main standardized report files are:
 
 Shortcomings-specific reports are stored under the corresponding `<work_root>/eg*/` output directories.
 
+
+## License
+
+The code written for GIDS-Eval is licensed under Apache 2.0 (`LICENSE`). The adapted detector code keeps its own terms: Argus, LibAUC, and CTDNE are MIT, Anomal-E and the two web libraries are Apache 2.0, and the Euler, VGRNN, and PIKACHU folders come from repositories without a license and are included only to reproduce the paper's comparison. `NOTICE.md` lists each part.
